@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/m0x14o/xhs-needs-mining/schema/normalized-schema.json",
+  "title": "xhs-needs-mining normalized payload",
+  "type": "object",
+  "required": ["run_meta", "clusters", "leads"],
+  "properties": {
+    "run_meta": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": {"type": "string"},
+        "start_mode": {"type": "string"},
+        "seed_keywords": {"type": "array", "items": {"type": "string"}},
+        "searched_keywords": {"type": "array", "items": {"type": "string"}},
+        "effective_leads": {"type": "integer"},
+        "skipped_notes": {"type": "integer"},
+        "stop_reason": {"type": "string"},
+        "max_runtime_hours": {"type": ["integer", "number"]},
+        "notes": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "clusters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["cluster_name"],
+        "properties": {
+          "cluster_name": {"type": "string"},
+          "target_people": {"type": "string"},
+          "core_need": {"type": "string"},
+          "trigger_scenarios": {"type": "array", "items": {"type": "string"}},
+          "existing_solutions": {"type": "array", "items": {"type": "string"}},
+          "solution_gaps": {"type": "array", "items": {"type": "string"}},
+          "delivery_shape": {"type": "string"},
+          "evidence_level": {"type": "string"},
+          "supply_state": {"type": "string"},
+          "opportunity_type": {"type": "string"},
+          "payer_role": {"type": "string"},
+          "acceptable_price_band": {"type": "string"},
+          "market_type": {"type": "string"},
+          "project_decision": {"type": "string"},
+          "commercial_value_level": {"type": "string"},
+          "commercial_value_shape": {"type": "string"},
+          "validation_plan": {"type": "array", "items": {"type": "string"}},
+          "kill_criteria": {"type": "array", "items": {"type": "string"}},
+          "counter_evidence": {"type": "array", "items": {"type": "string"}},
+          "why_not_build": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "leads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "note_id": {"type": "string"},
+          "title": {"type": "string"},
+          "author": {"type": "string"},
+          "publish_time": {"type": ["string", "integer", "number"]},
+          "cluster_hint": {"type": "string"},
+          "seed_keyword": {"type": "string"},
+          "comment_resonance": {"type": "array", "items": {"type": "string"}},
+          "need_signal": {"type": "array", "items": {"type": "string"}},
+          "constraint_signal": {"type": "array", "items": {"type": "string"}},
+          "solution_signal": {"type": "array", "items": {"type": "string"}},
+          "negative_signal": {"type": "array", "items": {"type": "string"}},
+          "price_signal": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

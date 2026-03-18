@@ -1,0 +1,123 @@
+{
+  "run_meta": {
+    "mode": "smoke",
+    "start_mode": "具体场景",
+    "seed_keywords": [
+      "找图备注卡"
+    ],
+    "searched_keywords": [
+      "找图备注卡 求模板",
+      "找图备注卡 有没有现成工具",
+      "找图备注卡 太麻烦"
+    ],
+    "effective_leads": 3,
+    "skipped_notes": 0,
+    "stop_reason": "regression fixture for no-supply inference branch",
+    "max_runtime_hours": 1,
+    "notes": "fixture only; used to verify 有市场但没供应 branch"
+  },
+  "clusters": [
+    {
+      "cluster_name": "找图备注卡/花型备注模板",
+      "target_people": "面料销售/找样员/档口老板",
+      "core_need": "把客户口头描述、参考图和花型备注整理成一张可直接转发的标准备注卡，避免每次在聊天记录和收藏夹里翻图。",
+      "trigger_scenarios": [
+        "客户只会口头描述花型或发模糊参考图",
+        "每次都要翻聊天记录和收藏夹找旧图",
+        "不同人发给客户的备注格式不统一"
+      ],
+      "evidence_notes": [
+        "同类讨论里反复出现求模板、求现成工具、求小程序入口",
+        "评论更多是在互相发截图模板和备注卡样式"
+      ],
+      "evidence_comments": [
+        "有没有现成工具，别再让我翻收藏夹了",
+        "求模板，最好能直接填几个字段就发给客户",
+        "能不能做成小程序，每次搜帖子太麻烦",
+        "现在都是把别人发的图先存着，真正要用时又找不到"
+      ],
+      "derived_keywords": [
+        "找图备注卡",
+        "花型备注模板",
+        "备注卡小程序"
+      ],
+      "existing_solutions": [
+        "帖子教程",
+        "评论区互助",
+        "收藏夹截图模板",
+        "微信群里互相转图"
+      ],
+      "solution_gaps": [
+        "每次都要重新搜帖子和翻聊天记录",
+        "没有稳定入口，备注格式不统一",
+        "收藏的模板图太散，复用麻烦"
+      ],
+      "delivery_shape": "微信小程序",
+      "monetization_guess": "订阅",
+      "competition_score": 2,
+      "opportunity_score": 6.8,
+      "evidence_level": "待验证",
+      "evidence_gaps": [
+        "还缺明确价格带",
+        "还缺重复帖子数量"
+      ],
+      "why_now": "大家已经在找现成入口，但现在还主要靠帖子、截图和评论区互助。"
+    }
+  ],
+  "leads": [
+    {
+      "note_id": "fixture-nosupply-1",
+      "title": "找图备注卡有没有现成工具？",
+      "author": "测试样本A",
+      "publish_time": "2026-03-10 15:58:00",
+      "need_signal": [
+        "有没有现成工具",
+        "求推荐"
+      ],
+      "comment_resonance": [
+        "有没有现成工具，别再让我翻收藏夹了",
+        "求模板，最好能直接填几个字段就发给客户"
+      ],
+      "cluster_hint": "找图备注卡/花型备注模板",
+      "seed_keyword": "找图备注卡"
+    },
+    {
+      "note_id": "fixture-nosupply-2",
+      "title": "找图备注卡模板汇总",
+      "author": "测试样本B",
+      "publish_time": "2026-03-10 15:59:00",
+      "raw_supply_signal": [
+        "帖子教程",
+        "评论区互助",
+        "截图模板"
+      ],
+      "solution_signal": [
+        "模板",
+        "帖子"
+      ],
+      "comment_resonance": [
+        "能不能做成小程序，每次搜帖子太麻烦",
+        "现在都是把别人发的图先存着，真正要用时又找不到"
+      ],
+      "cluster_hint": "找图备注卡/花型备注模板",
+      "seed_keyword": "找图备注卡"
+    },
+    {
+      "note_id": "fixture-nosupply-3",
+      "title": "找图备注卡真的太麻烦了",
+      "author": "测试样本C",
+      "publish_time": "2026-03-10 16:00:00",
+      "negative_signal": [
+        "太麻烦",
+        "翻收藏夹",
+        "格式不统一"
+      ],
+      "comment_resonance": [
+        "每次都要翻聊天记录和收藏夹找旧图",
+        "没有固定格式，谁发给客户都不一样"
+      ],
+      "cluster_hint": "找图备注卡/花型备注模板",
+      "seed_keyword": "找图备注卡"
+    }
+  ]
+}

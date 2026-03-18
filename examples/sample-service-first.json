@@ -1,0 +1,125 @@
+{
+  "run_meta": {
+    "mode": "smoke",
+    "start_mode": "具体场景",
+    "seed_keywords": [
+      "脚本代写"
+    ],
+    "searched_keywords": [
+      "口播脚本 代写 多少钱",
+      "短视频编导 外包 报价",
+      "视频脚本 可以代做吗"
+    ],
+    "effective_leads": 3,
+    "skipped_notes": 0,
+    "stop_reason": "regression fixture for service-first commercial value branch",
+    "max_runtime_hours": 1,
+    "notes": "fixture only; used to verify 服务先行 branch"
+  },
+  "clusters": [
+    {
+      "cluster_name": "短视频脚本代写/编导外包",
+      "target_people": "中小商家/本地店主/想稳定更新视频的运营团队",
+      "core_need": "想快速拿到能直接拍的短视频脚本和编导方案，不想自己反复改稿和试错。",
+      "trigger_scenarios": [
+        "老板要连续更新账号，但团队没人会写脚本",
+        "自己用 AI 写出来的脚本太空，还是得人工改很多版",
+        "更关心有人直接交付结果，而不是自己学工具"
+      ],
+      "evidence_notes": [
+        "同类内容里常见按条报价、包月代写和编导外包",
+        "评论区重点是询价、问能不能代做、问周期和修改次数"
+      ],
+      "evidence_comments": [
+        "可以直接代写吗，怎么收费",
+        "一条口播脚本多少钱，长期做有套餐吗",
+        "我不想自己折腾提示词，想直接给我成稿",
+        "能不能连选题一起包了"
+      ],
+      "derived_keywords": [
+        "脚本代写",
+        "编导外包",
+        "口播脚本报价"
+      ],
+      "existing_solutions": [
+        "个人接单",
+        "编导工作室",
+        "按条代写",
+        "包月服务"
+      ],
+      "solution_gaps": [
+        "质量高度依赖人工经验",
+        "客户更买交付结果，不是买工具账号",
+        "先跑服务更容易验证标准化边界"
+      ],
+      "delivery_shape": "代做服务",
+      "monetization_guess": "按次收费",
+      "competition_score": 5,
+      "opportunity_score": 6.0,
+      "evidence_level": "待验证",
+      "evidence_gaps": [
+        "还缺稳定复购数据",
+        "还缺可标准化比例"
+      ],
+      "why_now": "需求明确指向结果交付，用户关心的是有人直接写好，而不是再给一个工具。",
+      "supply_state": "服务型供给",
+      "opportunity_type": "代做先行",
+      "payer_role": "团队付费",
+      "acceptable_price_band": "199-999",
+      "market_type": "中市场中客单"
+    }
+  ],
+  "leads": [
+    {
+      "note_id": "fixture-service-1",
+      "title": "视频脚本可以代做吗？",
+      "author": "测试样本A",
+      "publish_time": "2026-03-12 16:01:00",
+      "need_signal": [
+        "可以代做吗",
+        "怎么收费"
+      ],
+      "comment_resonance": [
+        "可以直接代写吗，怎么收费",
+        "一条口播脚本多少钱，长期做有套餐吗"
+      ],
+      "cluster_hint": "短视频脚本代写/编导外包",
+      "seed_keyword": "脚本代写"
+    },
+    {
+      "note_id": "fixture-service-2",
+      "title": "短视频编导外包报价",
+      "author": "测试样本B",
+      "publish_time": "2026-03-12 16:02:00",
+      "raw_supply_signal": [
+        "接单",
+        "工作室",
+        "按条收费",
+        "包月服务"
+      ],
+      "comment_resonance": [
+        "我不想自己折腾提示词，想直接给我成稿",
+        "能不能连选题一起包了"
+      ],
+      "cluster_hint": "短视频脚本代写/编导外包",
+      "seed_keyword": "脚本代写"
+    },
+    {
+      "note_id": "fixture-service-3",
+      "title": "AI 写脚本还是不够省心",
+      "author": "测试样本C",
+      "publish_time": "2026-03-12 16:03:00",
+      "negative_signal": [
+        "改很多版",
+        "还是要人工",
+        "自己折腾太累"
+      ],
+      "comment_resonance": [
+        "自己写还是要改很多遍，不如找人代写",
+        "如果能直接给拍摄版脚本，我愿意付费"
+      ],
+      "cluster_hint": "短视频脚本代写/编导外包",
+      "seed_keyword": "脚本代写"
+    }
+  ]
+}

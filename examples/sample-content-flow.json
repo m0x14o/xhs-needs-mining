@@ -1,0 +1,125 @@
+{
+  "run_meta": {
+    "mode": "smoke",
+    "start_mode": "具体场景",
+    "seed_keywords": [
+      "开场钩子提示词"
+    ],
+    "searched_keywords": [
+      "开场钩子提示词 合集",
+      "爆款标题 提示词 模板",
+      "口播开头 文案 收藏"
+    ],
+    "effective_leads": 3,
+    "skipped_notes": 0,
+    "stop_reason": "regression fixture for content-flow commercial value branch",
+    "max_runtime_hours": 1,
+    "notes": "fixture only; used to verify 内容导流 branch"
+  },
+  "clusters": [
+    {
+      "cluster_name": "开场钩子/爆款标题提示词库",
+      "target_people": "做短视频和图文内容的个体创作者/运营新人",
+      "core_need": "想快速拿到能直接套用的开场钩子、标题模板和提示词，不想自己从零写。",
+      "trigger_scenarios": [
+        "每天发内容前都要找一句能吸引人点开的开头",
+        "收藏了一堆帖子和模板图，但真正要用时还是要重新翻",
+        "更想要现成文案思路和合集，而不是搭复杂工具"
+      ],
+      "evidence_notes": [
+        "同类内容大多还是帖子教程、合集整理、提示词分享",
+        "评论区主要在要完整版、要文档、求模板和催更下一期"
+      ],
+      "evidence_comments": [
+        "求整理成文档版，我直接收藏",
+        "有没有完整合集，单张图不好翻",
+        "这种提示词太适合做成长期更新合集了",
+        "我主要是想拿现成句式，不想每次自己写"
+      ],
+      "derived_keywords": [
+        "开场钩子提示词",
+        "爆款标题模板",
+        "口播开头合集"
+      ],
+      "existing_solutions": [
+        "帖子教程",
+        "合集图片",
+        "评论区互助",
+        "飞书文档整理"
+      ],
+      "solution_gaps": [
+        "内容太散，收藏后复用效率低",
+        "更多是知识整理，不是明确工具付费需求",
+        "用户更在意持续更新和筛选，而不是复杂交互"
+      ],
+      "delivery_shape": "网页工具",
+      "monetization_guess": "订阅",
+      "competition_score": 4,
+      "opportunity_score": 5.2,
+      "evidence_level": "待验证",
+      "evidence_gaps": [
+        "还缺明确付费信号",
+        "还缺工具型转化证据"
+      ],
+      "why_now": "这类需求长期存在，但当前主要消费方式仍是收藏教程、拿模板和等别人整理。",
+      "supply_state": "内容/帖子型供给",
+      "opportunity_type": "有市场但没供应",
+      "payer_role": "自己付费",
+      "acceptable_price_band": "0-9",
+      "market_type": "大市场低客单"
+    }
+  ],
+  "leads": [
+    {
+      "note_id": "fixture-content-1",
+      "title": "爆款标题提示词合集",
+      "author": "测试样本A",
+      "publish_time": "2026-03-12 15:55:00",
+      "raw_supply_signal": [
+        "帖子教程",
+        "合集图片",
+        "评论区互助"
+      ],
+      "solution_signal": [
+        "提示词",
+        "合集",
+        "模板"
+      ],
+      "comment_resonance": [
+        "求整理成文档版，我直接收藏",
+        "有没有完整合集，单张图不好翻"
+      ],
+      "cluster_hint": "开场钩子/爆款标题提示词库",
+      "seed_keyword": "开场钩子提示词"
+    },
+    {
+      "note_id": "fixture-content-2",
+      "title": "口播开头万能模板",
+      "author": "测试样本B",
+      "publish_time": "2026-03-12 15:56:00",
+      "comment_resonance": [
+        "这种提示词太适合做成长期更新合集了",
+        "我主要是想拿现成句式，不想每次自己写"
+      ],
+      "cluster_hint": "开场钩子/爆款标题提示词库",
+      "seed_keyword": "开场钩子提示词"
+    },
+    {
+      "note_id": "fixture-content-3",
+      "title": "开场钩子收藏太散了",
+      "author": "测试样本C",
+      "publish_time": "2026-03-12 15:57:00",
+      "negative_signal": [
+        "收藏太散",
+        "不好翻",
+        "每次重新找"
+      ],
+      "comment_resonance": [
+        "收藏了很多帖子，但真要用时还是得一个个翻",
+        "更想要整理好的合集，不用每次自己筛"
+      ],
+      "cluster_hint": "开场钩子/爆款标题提示词库",
+      "seed_keyword": "开场钩子提示词"
+    }
+  ]
+}

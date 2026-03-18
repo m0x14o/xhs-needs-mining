@@ -1,0 +1,125 @@
+{
+  "run_meta": {
+    "mode": "smoke",
+    "start_mode": "具体场景",
+    "seed_keywords": [
+      "补光色块"
+    ],
+    "searched_keywords": [
+      "补光色块 有没有现成入口",
+      "彩色补光屏 小程序",
+      "自拍 补光色卡 太麻烦"
+    ],
+    "effective_leads": 3,
+    "skipped_notes": 0,
+    "stop_reason": "regression fixture for consumer no-supply inference branch",
+    "max_runtime_hours": 1,
+    "notes": "fixture only; used to verify C-end 有市场但没供应 branch"
+  },
+  "clusters": [
+    {
+      "cluster_name": "手机补光色块/彩色补光屏",
+      "target_people": "女性用户/拍照爱好者/探店自拍人群",
+      "core_need": "拍照前快速找到合适的彩色补光色块，直接用手机全屏补光，不想每次都去搜帖子或翻收藏夹找图。",
+      "trigger_scenarios": [
+        "自拍、探店、夜景拍照时想要粉色、蓝色、紫色等氛围补光",
+        "没有专门补光灯，只想用手机临时补彩光",
+        "每次都要去小红书搜补光色块帖子，再把手机亮度拉满使用"
+      ],
+      "evidence_notes": [
+        "同类讨论里反复出现求现成入口、求色块合集、求小程序",
+        "评论更多是在互相发色块图、补光截图和收藏夹存图方法"
+      ],
+      "evidence_comments": [
+        "有没有直接能用的补光色块，不想每次搜帖子",
+        "求一个现成入口，拍照前翻半天色卡太麻烦",
+        "我现在都是搜到喜欢的色块图，再把手机亮度拉满用",
+        "要是能做成小程序就好了，打开就能切颜色"
+      ],
+      "derived_keywords": [
+        "补光色块",
+        "彩色补光屏",
+        "手机补光色卡"
+      ],
+      "existing_solutions": [
+        "小红书帖子色块图",
+        "收藏夹保存色卡图",
+        "相册里存别人做好的补光图",
+        "评论区互相发图"
+      ],
+      "solution_gaps": [
+        "每次都要重新搜帖子或翻收藏夹",
+        "没有稳定入口，找色和切换颜色麻烦",
+        "图片尺寸、亮度、纯度不稳定，使用体验看运气"
+      ],
+      "delivery_shape": "微信小程序",
+      "monetization_guess": "订阅",
+      "competition_score": 2,
+      "opportunity_score": 6.5,
+      "evidence_level": "待验证",
+      "evidence_gaps": [
+        "还缺明确价格带",
+        "还缺重复帖子数量",
+        "还缺明确付费意愿"
+      ],
+      "why_now": "用户已经形成搜色块帖、存图、临时补光的土办法，说明需求真实存在，但还缺稳定入口。"
+    }
+  ],
+  "leads": [
+    {
+      "note_id": "fixture-light-1",
+      "title": "补光色块有没有现成入口？",
+      "author": "测试样本A",
+      "publish_time": "2026-03-10 16:24:00",
+      "need_signal": [
+        "有没有现成入口",
+        "求推荐"
+      ],
+      "comment_resonance": [
+        "有没有直接能用的补光色块，不想每次搜帖子",
+        "求一个现成入口，拍照前翻半天色卡太麻烦"
+      ],
+      "cluster_hint": "手机补光色块/彩色补光屏",
+      "seed_keyword": "补光色块"
+    },
+    {
+      "note_id": "fixture-light-2",
+      "title": "自拍补光色卡合集",
+      "author": "测试样本B",
+      "publish_time": "2026-03-10 16:25:00",
+      "raw_supply_signal": [
+        "帖子教程",
+        "评论区互助",
+        "截图色卡",
+        "收藏夹存图"
+      ],
+      "solution_signal": [
+        "色卡",
+        "帖子"
+      ],
+      "comment_resonance": [
+        "我现在都是搜到喜欢的色块图，再把手机亮度拉满用",
+        "要是能做成小程序就好了，打开就能切颜色"
+      ],
+      "cluster_hint": "手机补光色块/彩色补光屏",
+      "seed_keyword": "补光色块"
+    },
+    {
+      "note_id": "fixture-light-3",
+      "title": "自拍补光找图真的太麻烦了",
+      "author": "测试样本C",
+      "publish_time": "2026-03-10 16:26:00",
+      "negative_signal": [
+        "太麻烦",
+        "翻收藏夹",
+        "每次重新找"
+      ],
+      "comment_resonance": [
+        "每次拍照前都要翻收藏夹和相册找旧图",
+        "图片亮度和颜色不稳定，得反复切换试"
+      ],
+      "cluster_hint": "手机补光色块/彩色补光屏",
+      "seed_keyword": "补光色块"
+    }
+  ]
+}

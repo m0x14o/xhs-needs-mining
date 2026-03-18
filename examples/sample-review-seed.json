@@ -1,0 +1,342 @@
+{
+  "run_meta": {
+    "mode": "review",
+    "source_files": [
+      "output/reports/leads-20260318-211333.json"
+    ],
+    "prepared_at": "2026-03-18T21:13:33.321139+08:00",
+    "stop_reason": "review seed prepared from prior runs"
+  },
+  "resume_keywords": [
+    "找图备注卡",
+    "花型备注模板",
+    "备注卡小程序"
+  ],
+  "validation_targets": [
+    "还缺明确价格带",
+    "还缺重复帖子数量"
+  ],
+  "route_queries": {
+    "求助": [
+      "找图备注卡 有没有现成工具",
+      "找图备注卡 求推荐",
+      "把客户口头描述 有没有现成工具",
+      "找图备注卡 有没有模板"
+    ],
+    "替代": [
+      "找图备注卡 用什么工具",
+      "把客户口头描述 用什么工具",
+      "找图备注卡 帖子教程 替代",
+      "找图备注卡 不用帖子教程怎么做"
+    ],
+    "吐槽": [
+      "找图备注卡 太麻烦",
+      "找图备注卡 太贵"
+    ],
+    "交易": [
+      "找图备注卡 报价",
+      "找图备注卡 多少钱",
+      "找图备注卡 值不值",
+      "找图备注卡 会员"
+    ]
+  },
+  "diagnostics": {
+    "route_coverage": {
+      "求助": {
+        "count": 8,
+        "share": 0.6667,
+        "lead_count": 2,
+        "supplement_count": 6
+      },
+      "替代": {
+        "count": 9,
+        "share": 0.6667,
+        "lead_count": 2,
+        "supplement_count": 7
+      },
+      "吐槽": {
+        "count": 4,
+        "share": 0.6667,
+        "lead_count": 2,
+        "supplement_count": 2
+      },
+      "交易": {
+        "count": 1,
+        "share": 0.0,
+        "lead_count": 0,
+        "supplement_count": 1
+      }
+    },
+    "quantity_status": {
+      "达标": 1
+    },
+    "quantity_totals": {
+      "support_leads": 3,
+      "notes": 2,
+      "comments": 4,
+      "solutions": 4,
+      "route_coverage": {
+        "求助": 8,
+        "替代": 9,
+        "吐槽": 4,
+        "交易": 1
+      },
+      "lead_route_coverage": {
+        "求助": 2,
+        "替代": 2,
+        "吐槽": 2,
+        "交易": 0
+      },
+      "supplement_route_coverage": {
+        "求助": 6,
+        "替代": 7,
+        "吐槽": 2,
+        "交易": 1
+      }
+    },
+    "alerts": [
+      "固定路由证据偏薄：交易。"
+    ]
+  },
+  "focus_clusters": [
+    {
+      "cluster_name": "找图备注卡/花型备注模板",
+      "delivery_shape": "微信小程序",
+      "evidence_level": "待验证",
+      "opportunity_score": 7.25,
+      "interaction_opportunity_score": 7.25,
+      "raw_opportunity_score": 6.8,
+      "priority_score": 7.61,
+      "adjusted_score": 7.6,
+      "gate_status": "通过",
+      "gate_missing_buckets": [],
+      "field_completion": {
+        "filled": 14,
+        "total": 14,
+        "ratio": 1.0,
+        "present_fields": [
+          "立项建议",
+          "机会类型",
+          "供给状态",
+          "谁付钱",
+          "价格带",
+          "市场类型",
+          "商业价值强弱",
+          "商业价值形态",
+          "经济杠杆",
+          "产品化理由",
+          "效率楔子",
+          "反证",
+          "验证计划",
+          "kill 条件"
+        ],
+        "missing_fields": []
+      },
+      "inferred_fields": [
+        "payer_role",
+        "market_type",
+        "acceptable_price_band",
+        "supply_state",
+        "opportunity_type",
+        "why_now_product",
+        "efficiency_wedge",
+        "project_decision",
+        "commercial_value_shape",
+        "commercial_value_level",
+        "mvp_hypothesis",
+        "validation_plan",
+        "next_step",
+        "counter_evidence",
+        "why_not_build",
+        "kill_criteria",
+        "economic_leverage"
+      ],
+      "core_need": "把客户口头描述、参考图和花型备注整理成一张可直接转发的标准备注卡，避免每次在聊天记录和收藏夹里翻图。",
+      "why_now": "大家已经在找现成入口，但现在还主要靠帖子、截图和评论区互助。",
+      "why_now_product": "用户已经反复在问、在找、在抄，但当前供给还停留在教程、模板、帖子或评论区互助，值得把分散解法收敛成产品。",
+      "efficiency_wedge": "把原本散落在帖子、模板和评论区里的步骤收敛到微信内一次即用的入口。",
+      "project_decision": "先验证再立项",
+      "opportunity_type": "有市场但没供应",
+      "supply_state": "内容/帖子型供给",
+      "payer_role": "老板付费",
+      "acceptable_price_band": "39-199",
+      "market_type": "中市场中客单",
+      "commercial_value_level": "中强",
+      "commercial_value_shape": "轻工具",
+      "economic_leverage": "提转化",
+      "evidence_gaps": [
+        "还缺明确价格带",
+        "还缺重复帖子数量"
+      ],
+      "derived_keywords": [
+        "找图备注卡",
+        "花型备注模板",
+        "备注卡小程序"
+      ],
+      "existing_solutions": [
+        "帖子教程",
+        "评论区互助",
+        "收藏夹截图模板",
+        "微信群里互相转图"
+      ],
+      "solution_gaps": [
+        "每次都要重新搜帖子和翻聊天记录",
+        "没有稳定入口，备注格式不统一",
+        "收藏的模板图太散，复用麻烦"
+      ],
+      "evidence_comments": [
+        "有没有现成工具，别再让我翻收藏夹了",
+        "求模板，最好能直接填几个字段就发给客户",
+        "能不能做成小程序，每次搜帖子太麻烦",
+        "现在都是把别人发的图先存着，真正要用时又找不到"
+      ],
+      "counter_evidence": [
+        "评论里可能更多是在求教程/求资料，不一定等于愿意为独立产品付费。"
+      ],
+      "why_not_build": "如果补证据后发现用户真正想要的是教程、模板或社群资料，而不是稳定工具入口，这条线更适合内容获客，不适合单独立项。",
+      "next_step": "先做一个只覆盖单场景的最小入口，验证用户是否愿意用结构化工具替代搜帖子和抄模板。",
+      "validation_plan": [
+        "继续补 3-5 条直接求现成工具/求代做的证据，确认不是单纯求教程。",
+        "验证用户是否愿意用结构化输入替代搜帖子、抄模板和翻评论区。"
+      ],
+      "kill_criteria": [
+        "补搜后仍只有围观/求教程，没有直接求助或付费信号，就降级或放弃。",
+        "验证后如果用户更想要资料包，而不是稳定可复用的入口，不继续做工具。"
+      ],
+      "mvp_hypothesis": "先做一个微信内可直接打开的轻表单/生成器，只覆盖一个最短输入-输出闭环。",
+      "support_lead_count": 3,
+      "support_seed_keywords": [
+        "找图备注卡"
+      ],
+      "route_coverage": {
+        "求助": 8,
+        "替代": 9,
+        "吐槽": 4,
+        "交易": 1
+      },
+      "lead_route_coverage": {
+        "求助": 2,
+        "替代": 2,
+        "吐槽": 2,
+        "交易": 0
+      },
+      "supplement_route_coverage": {
+        "求助": 6,
+        "替代": 7,
+        "吐槽": 2,
+        "交易": 1
+      },
+      "route_backfill_meta": {
+        "matched_entries": 0,
+        "unmatched_entries": 9,
+        "supplement_examples": {
+          "求助": [
+            "同类讨论里反复出现求模板、求现成工具、求小程序入口",
+            "有没有现成工具，别再让我翻收藏夹了",
+            "求模板，最好能直接填几个字段就发给客户"
+          ],
+          "替代": [
+            "同类讨论里反复出现求模板、求现成工具、求小程序入口",
+            "评论更多是在互相发截图模板和备注卡样式",
+            "有没有现成工具，别再让我翻收藏夹了"
+          ],
+          "吐槽": [
+            "能不能做成小程序，每次搜帖子太麻烦",
+            "收藏的模板图太散，复用麻烦"
+          ],
+          "交易": [
+            "评论里可能更多是在求教程/求资料，不一定等于愿意为独立产品付费。"
+          ]
+        }
+      },
+      "evidence_counts": {
+        "mode": "smoke",
+        "targets": {
+          "lead_min": 1,
+          "note_min": 1,
+          "comment_min": 2,
+          "solution_min": 1,
+          "route_distinct_min": 2,
+          "risk_trade_min": 1
+        },
+        "lead_count": 3,
+        "note_count": 2,
+        "comment_count": 4,
+        "solution_count": 4,
+        "seed_count": 1,
+        "route_distinct_count": 4,
+        "risk_trade_count": 5,
+        "lead_route_coverage": {
+          "求助": 2,
+          "替代": 2,
+          "吐槽": 2,
+          "交易": 0
+        },
+        "supplement_route_coverage": {
+          "求助": 6,
+          "替代": 7,
+          "吐槽": 2,
+          "交易": 1
+        },
+        "route_coverage": {
+          "求助": 8,
+          "替代": 9,
+          "吐槽": 4,
+          "交易": 1
+        },
+        "coverage_ratio": 1.0,
+        "status": "达标",
+        "shortfalls": []
+      },
+      "archetype_mix": [
+        {
+          "name": "资源/模板帖",
+          "count": 2
+        },
+        {
+          "name": "求助帖",
+          "count": 1
+        }
+      ],
+      "interaction_bias_mix": [
+        {
+          "name": "求助聚集型",
+          "count": 2
+        },
+        {
+          "name": "资源领取型",
+          "count": 1
+        }
+      ],
+      "product_signal_mix": [
+        {
+          "name": "中",
+          "count": 2
+        },
+        {
+          "name": "弱",
+          "count": 1
+        }
+      ],
+      "resolution_stage_mix": [
+        {
+          "name": "现成入口",
+          "count": 2
+        },
+        {
+          "name": "混合待判",
+          "count": 1
+        }
+      ],
+      "cluster_interaction_takeaway": "这个机会簇更像真实问题在聚集，优先看重复求助和“有没有现成工具”。",
+      "cluster_interaction_risk": "资源帖占比高，最容易把“求资料/求模板”误判成愿意买工具。",
+      "cluster_resolution_takeaway": "这个机会簇已经从“想学”转向“要现成工具/一键入口”，可以同步抬高 demand_score 和 pay_score。",
+      "demand_score": 7.9,
+      "pain_score": 6.19,
+      "pay_score": 6.89,
+      "build_fit_score": 7.6,
+      "competition_risk_score": 0.0
+    }
+  ],
+  "drop_candidates": []
+}
